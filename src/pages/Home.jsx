@@ -273,7 +273,7 @@ export default function Home() {
                     fontWeight: '500'
                   }}
                 >
-                  {heroSettings?.description || "NIKAN, a global-facing brand of Tirupati Colour Pens Pvt. Ltd. (est. 2008), specializes in the manufacturing of writing and coloring instruments for international importers "}
+                  {heroSettings?.description || "NIKAN, a global-facing brand of Tirupati Colour Pens Pvt. Ltd. (est. 2008), specializes in the manufacturing of writing and coloring instruments for international importers and bulk distributors."}
                 </motion.p>
                 {heroSettings?.description2 && (
                   <motion.p

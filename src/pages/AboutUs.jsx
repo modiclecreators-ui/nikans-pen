@@ -139,7 +139,7 @@ export default function AboutUs() {
           <div className="legacy-logo-box">
             <img src={logo} alt="Nikan Logo" style={{ height: '65px', width: 'auto', objectFit: 'contain' }} />
           </div>
-          <h2 className="legacy-header-title">About the Company</h2>
+          <h2 className="legacy-header-title">About the Company.</h2>
         </div>
 
         <div className="legacy-content legacy-grid-container">
